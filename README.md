@@ -1,4 +1,6 @@
 # Smart Wallets
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Faa-sdk.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Faa-sdk?ref=badge_shield)
+
 
 Build zero friction sign up and transaction flows with smart accounts. Sign up with email, login with passkeys, transact with sponsored gas, and checkout in one click with transaction batching.
 
@@ -43,3 +45,7 @@ npx turbo login --sso-team=alchemy-dot-com
 so that you can benefit from remote caching in your builds!
 
 We welcome contributions to `aa-sdk`. Please see our [contributing guidelines](CONTRIBUTING.md) for more information.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Faa-sdk.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Faa-sdk?ref=badge_large)
